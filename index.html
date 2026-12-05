@@ -100,22 +100,26 @@
 </head>
 <body>
 <div class="wrap">
+  <!-- MENU:INICIO -->
+  <style>
+  .menu { display: flex; gap: 22px; padding: 18px 0 12px; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .menu a { text-decoration: none; color: var(--muted); font-weight: 500; padding-bottom: 4px; }
+  .menu a:hover { color: var(--accent); }
+  .menu a.activo { color: var(--accent); border-bottom: 2px solid var(--accent); }
+</style>
+  <nav class="menu"><a href="index.html" class="activo">Sobre mí</a><a href="notas/index.html">Publicaciones</a></nav>
+  <!-- MENU:FIN -->
 
   <header>
     <h1>Manuel Fernando Larrea Roller</h1>
-    <p class="tagline">Finanzas de infraestructura y real estate</p>
-    <p class="sub">Estructuración y modelamiento financiero · Economía y Finanzas, Universidad del Pacífico y University of London (LSE)</p>
+    <p class="tagline">Estudiante de Finanzas y bachiller en Economía (Universidad del Pacífico), con estudios en University of London (LSE)</p>
+    <p class="sub">Experiencia en infraestructura, private equity y real estate: inversiones, financiamiento de proyectos y modelamiento financiero</p>
     <div class="buttons">
       <a class="btn primary" href="https://www.linkedin.com/in/maferlarrear" rel="noopener">LinkedIn</a>
       <a class="btn ghost" href="cv.pdf">Descargar CV</a>
     </div>
   </header>
 
-  <div class="stats" aria-label="Cifras destacadas">
-    <div class="stat"><strong>S/ 500 M</strong><span>pipeline de inversiones planificado</span></div>
-    <div class="stat"><strong>S/ 150 M</strong><span>capital extranjero originado</span></div>
-    <div class="stat"><strong>+120</strong><span>alumnos de Finanzas Corporativas</span></div>
-  </div>
 
   <section>
     <h2>Experiencia</h2>
@@ -123,31 +127,31 @@
     <div class="item">
       <span class="org">Deperu Hub Construcción</span><span class="when">dic 2025 – sep 2026</span>
       <span class="role">Coordinador de finanzas y asesor financiero de proyectos de Obras por Impuestos</span>
-      <p class="line">Lideré la planificación financiera de un pipeline de S/ 500 millones a tres años y asistí en la originación de S/ 150 millones de capital israelí y canadiense.</p>
+      <p class="line">Lideré la planificación financiera de un pipeline de S/ 500 millones a tres años y desarrollé el presupuesto y las garantías de un proyecto de infraestructura vial de S/ 267 millones. Asistí en la originación de S/ 150 millones de capital israelí y canadiense, y presupuesté proyectos de maquinaria por S/ 125 millones para la respuesta al Fenómeno El Niño.</p>
     </div>
 
     <div class="item">
       <span class="org">UPI · Unión para la Infraestructura (Credicorp–Sura)</span><span class="when">ene – mar 2025</span>
       <span class="role">Analista de estructuración de negocios</span>
-      <p class="line">Evalué activos hidroeléctricos y de transmisión y di seguimiento a los SPV de activos carreteros en México y Perú.</p>
+      <p class="line">Evalué oportunidades de inversión en activos hidroeléctricos y de transmisión mediante modelamiento financiero y análisis de transacción. Gestioné el seguimiento financiero, contable y legal de los SPV de activos carreteros en México y Perú, y asistí en la presentación de un proyecto eólico.</p>
     </div>
 
     <div class="item">
       <span class="org">Colabora Aliado Inmobiliario</span><span class="when">ago – nov 2024</span>
       <span class="role">Analista Jr. de finanzas y estrategia</span>
-      <p class="line">Controlé el negocio de comercialización y evalué oportunidades de inversión inmobiliaria en Perú y EE. UU.</p>
+      <p class="line">Controlé financieramente el negocio de comercialización con proyecciones y monitoreo de resultados, y evalué oportunidades de inversión inmobiliaria en Perú y EE. UU. Atendí la relación con inversionistas en la comercialización de oportunidades de inversión.</p>
     </div>
 
     <div class="item">
       <span class="org">Corporación Breca</span><span class="when">dic 2023 – jul 2024</span>
       <span class="role">Practicante, Vicepresidencia Corporativa de Finanzas</span>
-      <p class="line">Preparé el reporte mensual al CEO, al CFO y a los VP y secciones de la sesión trimestral de Directorio.</p>
+      <p class="line">Reporté mensualmente al CEO, al CFO y a los VP el desempeño de los negocios y del portafolio, y preparé secciones de la sesión trimestral de Directorio: resultados, valorización de portafolio y situación de mercado.</p>
     </div>
 
     <div class="item">
       <span class="org">Banco Santander Perú</span><span class="when">may – oct 2023</span>
       <span class="role">Practicante de Coverage, banca de inversión y corporativa</span>
-      <p class="line">Asistí en el establecimiento de líneas de crédito locales e internacionales para clientes corporativos.</p>
+      <p class="line">Mantuve la relación con las áreas de tesorería de Breca, Romero, Interbank y Nexus y asistí en el establecimiento de líneas de crédito locales e internacionales (plan de negocio, proyecciones financieras, rating y KYC) y en la originación del banco: deep dives de clientes, bases de datos y monitoreo de portafolio.</p>
     </div>
   </section>
 
@@ -185,6 +189,42 @@
   </section>
 
   <!-- NOTAS:INICIO -->
+  <section id="notas">
+    <h2>Notas y videos</h2>
+<style>
+  .back { display: inline-block; margin: 40px 0 0; font-size: 15px; text-decoration: none; }
+  article { padding: 24px 0 48px; }
+  article h1 { font-size: clamp(26px, 5vw, 36px); margin: 8px 0 6px; }
+  article h2 { font-size: 20px; margin: 28px 0 8px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .04em;
+         text-transform: uppercase; color: var(--accent); background: var(--accent-soft);
+         padding: 2px 8px; border-radius: 4px; }
+  .video { position: relative; padding-top: 56.25%; margin: 0 0 24px; border-radius: 8px; overflow: hidden; }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .entry { display: block; text-decoration: none; color: inherit; padding: 14px 0;
+           border-top: 1px solid var(--line); }
+  .entry:first-of-type { border-top: 0; padding-top: 0; }
+  .entry .t { font-weight: 600; color: var(--accent); }
+  .entry .r { color: var(--muted); font-size: 15px; margin: 2px 0 0; }
+  figure { margin: 20px 0 24px; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
+  .tabla { overflow-x: auto; margin: 12px 0 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th { background: var(--accent); color: var(--bg); font-weight: 600; text-align: left; padding: 6px 8px;
+       vertical-align: bottom; font-size: 13px; }
+  td { padding: 5px 8px; border-bottom: 1px solid var(--line); }
+  td:first-child { min-width: 170px; }
+  th.n, td.n { text-align: right; }
+  td.n { white-space: nowrap; }
+  p.fuente { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  sup a.fn { text-decoration: none; font-size: 12px; padding: 0 1px; }
+  ol.notas { font-size: 14px; color: var(--muted); padding-left: 22px; }
+  ol.notas li { margin: 0 0 6px; }
+  ol.notas a { text-decoration: none; }
+</style>
+    <a class="entry" href="notas/2026-12-04-inflacion-noviembre.html"><span class="tag">Nota</span> <span class="when">4 dic 2026</span><br><span class="t">Inflación noviembre 2026: 6,27%, la mayor inflación desde mediados de 2023, expectativas ancladas al rango meta en 2027 y 2028</span><p class="r">La inflación de 12 meses en Lima llegó a 6,27%, empujada por alimentos y transporte; las expectativas apuntan a volver al rango meta desde fines de 2027.</p></a>
+  </section>
   <!-- NOTAS:FIN -->
 
   <footer>

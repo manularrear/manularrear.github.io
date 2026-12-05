@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inflación noviembre 2026: 6,27%, la mayor inflación desde mediados de 2023, expectativas ancladas al rango meta en 2027 y 2028 · Manuel Fernando Larrea Roller</title>
+<meta name="description" content="La inflación de 12 meses en Lima llegó a 6,27%, empujada por alimentos y transporte; las expectativas apuntan a volver al rango meta desde fines de 2027.">
+<meta name="author" content="Manuel Fernando Larrea Roller">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --surface: #ffffff;
+    --text: #1c2430;
+    --muted: #5d6673;
+    --line: #e4e1da;
+    --accent: #1f4e79;
+    --accent-soft: #e8eef5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12161c;
+      --surface: #1a2029;
+      --text: #e6e9ee;
+      --muted: #9aa3af;
+      --line: #2a313c;
+      --accent: #8fb6dc;
+      --accent-soft: #1f2a37;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+  a { color: var(--accent); }
+  h1, h2 { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; }
+
+  header { padding: 72px 0 40px; border-bottom: 1px solid var(--line); }
+  h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.15; margin: 0 0 10px; }
+  .tagline { font-size: 19px; color: var(--accent); font-weight: 500; margin: 0 0 6px; }
+  .sub { color: var(--muted); margin: 0 0 24px; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-block; padding: 9px 18px; border-radius: 6px;
+    text-decoration: none; font-weight: 500; font-size: 15px;
+    border: 1px solid var(--accent);
+  }
+  .btn.primary { background: var(--accent); color: var(--bg); }
+  .btn.ghost { color: var(--accent); }
+
+  .stats {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+    padding: 28px 0; border-bottom: 1px solid var(--line);
+  }
+  .stat strong { display: block; font-size: 22px; font-weight: 600; }
+  .stat span { font-size: 13px; color: var(--muted); }
+
+  section { padding: 36px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 24px; margin: 0 0 20px; }
+  .item { display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; margin-bottom: 20px; }
+  .item:last-child { margin-bottom: 0; }
+  .org { font-weight: 600; }
+  .when { color: var(--muted); font-size: 14px; white-space: nowrap; }
+  .role { color: var(--muted); font-size: 15px; grid-column: 1 / -1; }
+  .line { grid-column: 1 / -1; margin: 2px 0 0; }
+
+  footer { padding: 36px 0 56px; color: var(--muted); font-size: 15px; }
+  footer p { margin: 4px 0; }
+
+  @media (max-width: 560px) {
+    header { padding-top: 48px; }
+    .stats { grid-template-columns: 1fr; }
+    .item { grid-template-columns: 1fr; }
+    .when { white-space: normal; }
+  }
+
+  .back { display: inline-block; margin: 40px 0 0; font-size: 15px; text-decoration: none; }
+  article { padding: 24px 0 48px; }
+  article h1 { font-size: clamp(26px, 5vw, 36px); margin: 8px 0 6px; }
+  article h2 { font-size: 20px; margin: 28px 0 8px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .04em;
+         text-transform: uppercase; color: var(--accent); background: var(--accent-soft);
+         padding: 2px 8px; border-radius: 4px; }
+  .video { position: relative; padding-top: 56.25%; margin: 0 0 24px; border-radius: 8px; overflow: hidden; }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .entry { display: block; text-decoration: none; color: inherit; padding: 14px 0;
+           border-top: 1px solid var(--line); }
+  .entry:first-of-type { border-top: 0; padding-top: 0; }
+  .entry .t { font-weight: 600; color: var(--accent); }
+  .entry .r { color: var(--muted); font-size: 15px; margin: 2px 0 0; }
+  figure { margin: 20px 0 24px; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
+  .tabla { overflow-x: auto; margin: 12px 0 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th { background: var(--accent); color: var(--bg); font-weight: 600; text-align: left; padding: 6px 8px;
+       vertical-align: bottom; font-size: 13px; }
+  td { padding: 5px 8px; border-bottom: 1px solid var(--line); }
+  td:first-child { min-width: 170px; }
+  th.n, td.n { text-align: right; }
+  td.n { white-space: nowrap; }
+  p.fuente { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  sup a.fn { text-decoration: none; font-size: 12px; padding: 0 1px; }
+  ol.notas { font-size: 14px; color: var(--muted); padding-left: 22px; }
+  ol.notas li { margin: 0 0 6px; }
+  ol.notas a { text-decoration: none; }
+
+  .menu { display: flex; gap: 22px; padding: 18px 0 12px; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .menu a { text-decoration: none; color: var(--muted); font-weight: 500; padding-bottom: 4px; }
+  .menu a:hover { color: var(--accent); }
+  .menu a.activo { color: var(--accent); border-bottom: 2px solid var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="menu"><a href="../index.html">Sobre mí</a><a href="../notas/index.html" class="activo">Publicaciones</a></nav>
+  <article>
+    <span class="tag">Nota</span>
+    <h1>Inflación noviembre 2026: 6,27%, la mayor inflación desde mediados de 2023, expectativas ancladas al rango meta en 2027 y 2028</h1>
+    <p class="meta">4 dic 2026 · Manuel Fernando Larrea Roller</p>
+    
+    <p>En noviembre la inflación de 12 meses fue de 6,27%<sup><a class="fn" id="r1" href="#n1">1</a></sup>, la mayor en 3 años y medio, y la inflación sin alimentos y energía (SAE)<sup><a class="fn" id="r2" href="#n2">2</a></sup> fue de 4,87%. Los agentes económicos esperan un incremento transitorio de la inflación que se normalice al finalizar 2027 y se mantenga en 2028. La expectativa es que se alcance una tendencia bajista en los siguientes meses para lograr una inflación a 12 meses de 3,11%<sup><a class="fn" id="r3" href="#n3">3</a></sup>, aún por encima del rango meta<sup><a class="fn" id="r4" href="#n4">4</a></sup>.</p>
+<h2>Inflación</h2>
+<p>Desde junio 2023 no se registraba una inflación anual mayor a 6,27%; y desde mayo 2023, una inflación SAE mayor a 4,87%. Desde agosto 2025, cuando la inflación registró 1,11%, se observa una tendencia alcista. Desde marzo 2026, ambas se encuentran por encima del límite superior del rango meta del 3%. Desde octubre 1998, la inflación solo ha sido mayor que la actual en 21 meses: de octubre 2008 a enero 2009, en diciembre de 2021 y de marzo 2022 a junio 2023<sup><a class="fn" id="r5" href="#n5">5</a></sup>.</p>
+<figure><picture><source srcset="img/inflacion_20_anios_v3.svg" media="(prefers-color-scheme: dark)"><img src="img/inflacion_20_anios_v2.svg" alt="Inflación de 12 meses y SAE, últimos 20 años" loading="lazy"></picture></figure>
+<p>En los últimos 12 meses, la inflación se asocia principalmente al aumento en los precios de los alimentos y del transporte<sup><a class="fn" id="r6" href="#n6">6</a></sup>, mientras que las comunicaciones contribuyeron a la baja. La mayor contribución viene de alimentos y bebidas no alcohólicas (2,29 pp)<sup><a class="fn" id="r7" href="#n7">7</a></sup>, transporte (2,09 pp) y restaurantes y hoteles (0,80 pp). Los que más han aumentado son transporte (16,8%), alimentos y bebidas no alcohólicas (9,5%) y restaurantes y hoteles (4,7%). Solo la división de comunicaciones contribuyó a la baja (−0,27 pp), con una caída de precios de 6,4%.</p>
+<figure><picture><source srcset="img/divisiones_inflacion_v3.svg" media="(prefers-color-scheme: dark)"><img src="img/divisiones_inflacion_v2.svg" alt="Peso en la canasta y parte de la inflación a 12 meses, por división de consumo" loading="lazy"></picture></figure>
+<p>En términos mensuales, la inflación de noviembre fue de 1,08%<sup><a class="fn" id="r8" href="#n8">8</a></sup>, la mayor desde marzo 2026, y la SAE, de 0,28%. En los últimos 10 años, una inflación mensual mayor solo se ha dado en 5 periodos: en marzo 2017, marzo y junio 2022, marzo 2023 y marzo 2026. En estos periodos la SAE fue mayor, entre 0,83% y 2,07%, lo cual refleja que este incremento se explica por alimentos y energía en conjunto.</p>
+<figure><picture><source srcset="img/inflacion_mensual_10_anios_v3.svg" media="(prefers-color-scheme: dark)"><img src="img/inflacion_mensual_10_anios_v2.svg" alt="Inflación mensual y SAE, últimos 10 años" loading="lazy"></picture></figure>
+<p>Los precios de los alimentos se han incrementado por condiciones climáticas adversas<sup><a class="fn" id="r9" href="#n9">9</a></sup>, mientras que los de la división de comunicaciones contribuyeron a la baja. La mayor contribución a la inflación mensual viene de alimentos y bebidas no alcohólicas (0,90 pp)<sup><a class="fn" id="r10" href="#n10">10</a></sup>, transporte (0,15 pp) y restaurantes y hoteles (0,07 pp). Los que más han aumentado son alimentos y bebidas no alcohólicas (3,7%), transporte (1,1%) y muebles y artículos del hogar (0,4%). En cambio, solo la división de comunicaciones contribuyó a la baja (−0,10 pp), con una caída de precios de -2,6%.</p>
+<h2>Expectativas de inflación</h2>
+<p>A 12 meses la expectativa de inflación de los agentes económicos es de 3,11%, que se encuentra por encima del rango meta de inflación, en una tendencia alcista. Desde enero 2026 la expectativa a 12 meses viene aumentando desde 2,02%. En julio sobrepasó el rango meta y lleva 5 meses por encima; es la más alta desde noviembre 2023<sup><a class="fn" id="r11" href="#n11">11</a></sup>. Para el cierre de 2026 la expectativa es una inflación en un rango de 4,00% a 5,25%.</p>
+<figure><picture><source srcset="img/encuesta_expectativas_v3.svg" media="(prefers-color-scheme: dark)"><img src="img/encuesta_expectativas_v2.svg" alt="Expectativas de inflación por tipo de agente" loading="lazy"></picture></figure>
+<p>Según la encuesta de expectativas de inflación, para los años 2027 y 2028 se espera una convergencia al rango meta. Para el primer año, se espera una inflación en un rango de 2,85% a 3,00%; y para el segundo, de 2,30% a 2,60%. Respecto a la encuesta de octubre, para el 2027 las expectativas de inflación se incrementaron. Los analistas económicos añadieron a su expectativa 0,25 pp; el sistema financiero, 0,05 pp; y las empresas no financieras la mantuvieron. Para 2028 se diferenciaron los analistas, que redujeron su expectativa en 0,15 pp, mientras que el resto la aumentó en 0,05 pp y 0,10 pp, respectivamente. Sobre 2026, estos grupos coincidieron en incrementar su expectativa en 0,85, 0,65 y 0,48 pp, respectivamente<sup><a class="fn" id="r12" href="#n12">12</a></sup>.</p>
+<p>En suma, a pesar del alto nivel actual de la inflación, las expectativas sobre la moderación de la inflación siguen ancladas a una convergencia al rango de política monetaria. Los agentes esperan una convergencia a partir de fines de 2027.</p>
+<h2>Anexo</h2>
+<p><strong>IPC de Lima Metropolitana por división de consumo, noviembre 2026</strong></p>
+<div class="tabla"><table><thead><tr><th>División de consumo (% y pp)</th><th class="n">Peso</th><th class="n">Var. mensual (%)</th><th class="n">Var. 12 meses (%)</th><th class="n">Incidencia mensual (pp)</th><th class="n">Incidencia 12 meses (pp)</th></tr></thead><tbody><tr><td><strong>Índice general</strong></td><td class="n"><strong>100,00</strong></td><td class="n"><strong>1,08</strong></td><td class="n"><strong>6,27</strong></td><td class="n"><strong>1,08</strong></td><td class="n"><strong>6,27</strong></td></tr><tr><td>Alimentos y bebidas no alcohólicas</td><td class="n">22,97</td><td class="n">3,69</td><td class="n">9,46</td><td class="n">0,90</td><td class="n">2,29</td></tr><tr><td>Transporte</td><td class="n">12,40</td><td class="n">1,12</td><td class="n">16,83</td><td class="n">0,15</td><td class="n">2,09</td></tr><tr><td>Restaurantes y hoteles</td><td class="n">15,88</td><td class="n">0,39</td><td class="n">4,70</td><td class="n">0,07</td><td class="n">0,80</td></tr><tr><td>Alojamiento, agua, luz y gas</td><td class="n">10,55</td><td class="n">0,03</td><td class="n">4,46</td><td class="n">0,00</td><td class="n">0,42</td></tr><tr><td>Educación</td><td class="n">8,61</td><td class="n">0,07</td><td class="n">3,60</td><td class="n">0,01</td><td class="n">0,32</td></tr><tr><td>Muebles y artículos del hogar</td><td class="n">5,11</td><td class="n">0,44</td><td class="n">4,01</td><td class="n">0,02</td><td class="n">0,19</td></tr><tr><td>Bienes y servicios diversos</td><td class="n">6,47</td><td class="n">0,21</td><td class="n">2,73</td><td class="n">0,01</td><td class="n">0,18</td></tr><tr><td>Recreación y cultura</td><td class="n">3,96</td><td class="n">0,31</td><td class="n">2,70</td><td class="n">0,01</td><td class="n">0,11</td></tr><tr><td>Prendas de vestir y calzado</td><td class="n">4,20</td><td class="n">0,26</td><td class="n">2,05</td><td class="n">0,01</td><td class="n">0,08</td></tr><tr><td>Salud</td><td class="n">3,48</td><td class="n">0,00</td><td class="n">1,02</td><td class="n">0,00</td><td class="n">0,03</td></tr><tr><td>Bebidas alcohólicas y tabaco</td><td class="n">1,61</td><td class="n">0,12</td><td class="n">2,03</td><td class="n">0,00</td><td class="n">0,03</td></tr><tr><td>Comunicaciones</td><td class="n">4,77</td><td class="n">−2,63</td><td class="n">−6,42</td><td class="n">−0,10</td><td class="n">−0,27</td></tr></tbody></table></div>
+<p class="fuente"><em>Fuente: INEI, Informe Técnico de Variación de Precios N° 12 (1-dic-2026), p. 8. Mensual: noviembre frente a octubre 2026; 12 meses: diciembre 2025 a noviembre 2026. Ordenado de mayor a menor incidencia a 12 meses.</em></p>
+<p><strong>Clases de consumo con mayor aporte a la inflación de 12 meses, noviembre 2026</strong></p>
+<div class="tabla"><table><thead><tr><th>Clase de consumo (% y pp)</th><th class="n">Peso</th><th class="n">Var. mensual (%)</th><th class="n">Var. 12 meses (%)</th><th class="n">Aporte aprox. 12 meses (pp)</th></tr></thead><tbody><tr><td>Transporte de pasajeros por carretera</td><td class="n">8,35</td><td class="n">1,17</td><td class="n">18,54</td><td class="n">1,55</td></tr><tr><td>Hortalizas, legumbres y tubérculos</td><td class="n">2,87</td><td class="n">13,04</td><td class="n">41,72</td><td class="n">1,20</td></tr><tr><td>Comida en restaurantes</td><td class="n">12,83</td><td class="n">0,39</td><td class="n">4,75</td><td class="n">0,61</td></tr><tr><td>Combustibles y lubricantes para vehículos</td><td class="n">1,06</td><td class="n">−2,70</td><td class="n">41,27</td><td class="n">0,44</td></tr><tr><td>Frutas</td><td class="n">2,50</td><td class="n">4,49</td><td class="n">10,79</td><td class="n">0,27</td></tr><tr><td>Carne</td><td class="n">5,23</td><td class="n">2,43</td><td class="n">3,65</td><td class="n">0,19</td></tr><tr><td>Gas</td><td class="n">1,07</td><td class="n">7,79</td><td class="n">15,48</td><td class="n">0,17</td></tr><tr><td>Servicios domésticos y para el hogar</td><td class="n">2,25</td><td class="n">0,82</td><td class="n">7,31</td><td class="n">0,16</td></tr><tr><td>Suministro de agua</td><td class="n">1,37</td><td class="n">0,00</td><td class="n">10,28</td><td class="n">0,14</td></tr><tr><td>Bebidas en restaurantes</td><td class="n">2,56</td><td class="n">0,42</td><td class="n">4,92</td><td class="n">0,13</td></tr></tbody></table></div>
+<p><strong>Clases de consumo con menor aporte a la inflación de 12 meses, noviembre 2026</strong></p>
+<div class="tabla"><table><thead><tr><th>Clase de consumo (% y pp)</th><th class="n">Peso</th><th class="n">Var. mensual (%)</th><th class="n">Var. 12 meses (%)</th><th class="n">Aporte aprox. 12 meses (pp)</th></tr></thead><tbody><tr><td>Servicios telefónicos</td><td class="n">4,29</td><td class="n">−3,18</td><td class="n">−8,26</td><td class="n">−0,35</td></tr><tr><td>Aceites y grasas</td><td class="n">0,54</td><td class="n">0,00</td><td class="n">−0,48</td><td class="n">0,00</td></tr><tr><td>Bebidas destiladas</td><td class="n">0,21</td><td class="n">0,00</td><td class="n">−0,51</td><td class="n">0,00</td></tr><tr><td>Vehículos a motor</td><td class="n">1,61</td><td class="n">0,84</td><td class="n">−0,06</td><td class="n">0,00</td></tr><tr><td>Productos textiles para el hogar</td><td class="n">0,17</td><td class="n">0,13</td><td class="n">−0,34</td><td class="n">0,00</td></tr><tr><td>Tabaco</td><td class="n">0,07</td><td class="n">0,00</td><td class="n">−0,20</td><td class="n">0,00</td></tr><tr><td>Servicios de hospital</td><td class="n">0,69</td><td class="n">0,00</td><td class="n">0,00</td><td class="n">0,00</td></tr><tr><td>Conservación y reparación de la vivienda</td><td class="n">0,03</td><td class="n">0,33</td><td class="n">0,82</td><td class="n">0,00</td></tr><tr><td>Productos para animales domésticos</td><td class="n">0,55</td><td class="n">−0,04</td><td class="n">0,24</td><td class="n">0,00</td></tr><tr><td>Café, té y cacao</td><td class="n">0,33</td><td class="n">0,45</td><td class="n">0,63</td><td class="n">0,00</td></tr></tbody></table></div>
+<p class="fuente"><em>Fuente: INEI, Informe Técnico de Variación de Precios N° 12 (1-dic-2026), variación por divisiones, grupos y clases de Lima Metropolitana. Aporte aproximado: peso × variación a 12 meses (cálculo propio; INEI no publica la incidencia por clase). Las clases del informe cubren 95,5% de la canasta.</em></p>
+<h2>Fuentes</h2>
+<ol class="notas"><li id="n1" value="1">Inflación de Lima Metropolitana. Fuente: INEI, publicada en BCRP, Nota Semanal N° 45 (3-dic-2026). <a href="#r1" aria-label="Volver al texto">↩</a></li><li id="n2" value="2">Inflación sin alimentos y energía (SAE): excluye del índice los alimentos y la energía, cuyos precios son los más volátiles. No es la inflación subyacente, que el BCRP publica aparte (3,32% en noviembre). <a href="#r2" aria-label="Volver al texto">↩</a></li><li id="n3" value="3">Fuente: BCRP, Encuesta de Expectativas Macroeconómicas, noviembre 2026 (Nota Semanal N° 45, 3-dic-2026). <a href="#r3" aria-label="Volver al texto">↩</a></li><li id="n4" value="4">Rango meta: meta de inflación BCRP de 2%, rango de tolerancia de 1% a 3%. Fuente: BCRP, Política monetaria – esquema de metas explícitas de inflación. <a href="#r4" aria-label="Volver al texto">↩</a></li><li id="n5" value="5">Fuente: BCRPData, series PN01273PM (IPC Lima Metropolitana, var. % 12 meses) y PN38707PM (IPC sin alimentos y energía), consulta del 04-dic-2026. <a href="#r5" aria-label="Volver al texto">↩</a></li><li id="n6" value="6">Fuente: INEI, Informe Técnico de Variación de Precios N° 12 (1-dic-2026), incidencia por divisiones de consumo en Lima Metropolitana, p. 8. <a href="#r6" aria-label="Volver al texto">↩</a></li><li id="n7" value="7">pp: puntos porcentuales. Las cifras de este párrafo son de los últimos 12 meses (diciembre 2025 a noviembre 2026): la variación es cuánto subieron los precios de cada división de consumo y la contribución, cuánto aportó a la inflación de 6,27% según su peso en la canasta. <a href="#r7" aria-label="Volver al texto">↩</a></li><li id="n8" value="8">Fuente: BCRP, series PN01271PM y PN01276PM (IPC Lima Metropolitana e IPC sin alimentos y energía, var. % mensual). <a href="#r8" aria-label="Volver al texto">↩</a></li><li id="n9" value="9">Fuente: INEI, Informe Técnico de Variación de Precios N° 12 (1-dic-2026), p. 7: oferta reducida de hortalizas y tubérculos por menor producción debida a factores climáticos y mayor costo de transporte. <a href="#r9" aria-label="Volver al texto">↩</a></li><li id="n10" value="10">Fuente: INEI, Informe Técnico de Variación de Precios N° 12 (1-dic-2026), p. 8. Cifras de noviembre frente a octubre: la contribución es cuánto aportó cada división a la inflación del mes según su peso en la canasta. <a href="#r10" aria-label="Volver al texto">↩</a></li><li id="n11" value="11">Fuente: BCRP, serie PD12912AM (expectativa de inflación a 12 meses) y Nota Semanal N° 45 (3-dic-2026). <a href="#r11" aria-label="Volver al texto">↩</a></li><li id="n12" value="12">Fuente: BCRP, Encuesta de Expectativas Macroeconómicas: Inflación, realizada al 29-nov-2026 (Nota Semanal N° 45). Respondieron 19 analistas, 12 empresas financieras y 283 no financieras. <a href="#r12" aria-label="Volver al texto">↩</a></li></ol>
+  </article>
+</div>
+</body>
+</html>

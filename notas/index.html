@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publicaciones · Manuel Fernando Larrea Roller</title>
+<meta name="description" content="Notas y videos de Manuel Fernando Larrea Roller sobre economía y finanzas en el Perú.">
+<meta name="author" content="Manuel Fernando Larrea Roller">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --surface: #ffffff;
+    --text: #1c2430;
+    --muted: #5d6673;
+    --line: #e4e1da;
+    --accent: #1f4e79;
+    --accent-soft: #e8eef5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12161c;
+      --surface: #1a2029;
+      --text: #e6e9ee;
+      --muted: #9aa3af;
+      --line: #2a313c;
+      --accent: #8fb6dc;
+      --accent-soft: #1f2a37;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+  a { color: var(--accent); }
+  h1, h2 { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; }
+
+  header { padding: 72px 0 40px; border-bottom: 1px solid var(--line); }
+  h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.15; margin: 0 0 10px; }
+  .tagline { font-size: 19px; color: var(--accent); font-weight: 500; margin: 0 0 6px; }
+  .sub { color: var(--muted); margin: 0 0 24px; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-block; padding: 9px 18px; border-radius: 6px;
+    text-decoration: none; font-weight: 500; font-size: 15px;
+    border: 1px solid var(--accent);
+  }
+  .btn.primary { background: var(--accent); color: var(--bg); }
+  .btn.ghost { color: var(--accent); }
+
+  .stats {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+    padding: 28px 0; border-bottom: 1px solid var(--line);
+  }
+  .stat strong { display: block; font-size: 22px; font-weight: 600; }
+  .stat span { font-size: 13px; color: var(--muted); }
+
+  section { padding: 36px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 24px; margin: 0 0 20px; }
+  .item { display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; margin-bottom: 20px; }
+  .item:last-child { margin-bottom: 0; }
+  .org { font-weight: 600; }
+  .when { color: var(--muted); font-size: 14px; white-space: nowrap; }
+  .role { color: var(--muted); font-size: 15px; grid-column: 1 / -1; }
+  .line { grid-column: 1 / -1; margin: 2px 0 0; }
+
+  footer { padding: 36px 0 56px; color: var(--muted); font-size: 15px; }
+  footer p { margin: 4px 0; }
+
+  @media (max-width: 560px) {
+    header { padding-top: 48px; }
+    .stats { grid-template-columns: 1fr; }
+    .item { grid-template-columns: 1fr; }
+    .when { white-space: normal; }
+  }
+
+  .back { display: inline-block; margin: 40px 0 0; font-size: 15px; text-decoration: none; }
+  article { padding: 24px 0 48px; }
+  article h1 { font-size: clamp(26px, 5vw, 36px); margin: 8px 0 6px; }
+  article h2 { font-size: 20px; margin: 28px 0 8px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .04em;
+         text-transform: uppercase; color: var(--accent); background: var(--accent-soft);
+         padding: 2px 8px; border-radius: 4px; }
+  .video { position: relative; padding-top: 56.25%; margin: 0 0 24px; border-radius: 8px; overflow: hidden; }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .entry { display: block; text-decoration: none; color: inherit; padding: 14px 0;
+           border-top: 1px solid var(--line); }
+  .entry:first-of-type { border-top: 0; padding-top: 0; }
+  .entry .t { font-weight: 600; color: var(--accent); }
+  .entry .r { color: var(--muted); font-size: 15px; margin: 2px 0 0; }
+  figure { margin: 20px 0 24px; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
+  .tabla { overflow-x: auto; margin: 12px 0 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th { background: var(--accent); color: var(--bg); font-weight: 600; text-align: left; padding: 6px 8px;
+       vertical-align: bottom; font-size: 13px; }
+  td { padding: 5px 8px; border-bottom: 1px solid var(--line); }
+  td:first-child { min-width: 170px; }
+  th.n, td.n { text-align: right; }
+  td.n { white-space: nowrap; }
+  p.fuente { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  sup a.fn { text-decoration: none; font-size: 12px; padding: 0 1px; }
+  ol.notas { font-size: 14px; color: var(--muted); padding-left: 22px; }
+  ol.notas li { margin: 0 0 6px; }
+  ol.notas a { text-decoration: none; }
+
+  .menu { display: flex; gap: 22px; padding: 18px 0 12px; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .menu a { text-decoration: none; color: var(--muted); font-weight: 500; padding-bottom: 4px; }
+  .menu a:hover { color: var(--accent); }
+  .menu a.activo { color: var(--accent); border-bottom: 2px solid var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="menu"><a href="../index.html">Sobre mí</a><a href="../notas/index.html" class="activo">Publicaciones</a></nav>
+  <section>
+    <h2>Publicaciones</h2>
+    <a class="entry" href="2026-12-04-inflacion-noviembre.html"><span class="tag">Nota</span> <span class="when">4 dic 2026</span><br><span class="t">Inflación noviembre 2026: 6,27%, la mayor inflación desde mediados de 2023, expectativas ancladas al rango meta en 2027 y 2028</span><p class="r">La inflación de 12 meses en Lima llegó a 6,27%, empujada por alimentos y transporte; las expectativas apuntan a volver al rango meta desde fines de 2027.</p></a>
+  </section>
+</div>
+</body>
+</html>
