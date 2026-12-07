@@ -82,7 +82,7 @@
   h2 { font-size: 24px; margin: 0 0 20px; }
   .item { display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; margin-bottom: 20px; }
   .item:last-child { margin-bottom: 0; }
-  .org { font-weight: 600; }
+  .org { font-weight: 600; font-size: 17px; }
   .when { color: var(--muted); font-size: 14px; white-space: nowrap; }
   .role { color: var(--muted); font-size: 15px; grid-column: 1 / -1; }
   .line { grid-column: 1 / -1; margin: 2px 0 0; }
@@ -112,8 +112,11 @@
 
   <header>
     <h1>Manuel Fernando Larrea Roller</h1>
-    <p class="tagline">Estudiante de Finanzas y bachiller en Economía (Universidad del Pacífico), con estudios en University of London (LSE).</p>
-    <p class="sub">Experiencia en infraestructura, private equity y real estate · Inversiones, financiamiento de proyectos y modelamiento financiero</p>
+    <p class="tagline" style="font-size:22px;font-weight:600;margin-bottom:8px">INFRAESTRUCTURA · PRIVATE EQUITY · REAL ESTATE</p>
+    <p style="font-size:18px;margin:0 0 10px">Inversiones · Financiamiento · Finanzas Corporativas</p>
+    <p class="sub" style="font-size:14px;margin:0">Bachiller en Economía · Bachiller en Finanzas (en curso) · Universidad del Pacífico</p>
+    <p class="sub" style="font-size:14px;margin:0">BSc Economics and Finance (en curso) · University of London (LSE)</p>
+    <p class="sub" style="font-size:14px">Lima, Perú</p>
     <div class="buttons">
       <a class="btn primary" href="https://www.linkedin.com/in/maferlarrear" rel="noopener">LinkedIn</a>
       <a class="btn ghost" href="cv.pdf">Descargar CV</a>
@@ -126,8 +129,8 @@
 
     <div class="item">
       <span class="org">Deperu Hub Construcción</span><span class="when">dic 2025 – sep 2026</span>
-      <span class="role">Coordinador de finanzas y asesor financiero de proyectos de Obras por Impuestos</span>
-      <p class="line">Lideré la planificación financiera de un pipeline de S/ 500 millones a tres años y desarrollé el presupuesto y las garantías de un proyecto de infraestructura vial de S/ 267 millones. Asistí en la originación de S/ 150 millones de capital israelí y canadiense, y presupuesté proyectos de maquinaria por S/ 125 millones para la respuesta al Fenómeno El Niño.</p>
+      <span class="role">Coordinador de finanzas y asesor financiero de proyectos</span>
+      <p class="line">Consolidé el capex de un pipeline de S/ 500 millones a tres años en Obras por Impuestos. Desarrollé el presupuesto y las garantías de un proyecto en infraestructura vial de S/ 300 millones. Asistí en la originación de S/ 150 millones de capital israelí y canadiense. Y presupuesté proyectos de maquinaria por S/ 125 millones para la respuesta de emergencia al Fenómeno El Niño.</p>
     </div>
 
     <div class="item">
@@ -170,12 +173,20 @@
   <section>
     <h2>Reconocimientos y cursos</h2>
     <div class="item">
-      <span class="org">Banco Central de Reserva del Perú</span><span class="when">2025</span>
-      <span class="role">Seleccionado para el Curso de Extensión de Finanzas Avanzadas</span>
+      <span class="org">Universidad de Lima</span><span class="when">mar – may 2026</span>
+      <span class="role">Curso especializado en Estrategias de Negociación y Resolución de Conflictos</span>
     </div>
     <div class="item">
-      <span class="org">Erasmus University Rotterdam</span><span class="when">jun 2025</span>
-      <span class="role">Advanced Valuation and Strategy: M&amp;A, Private Equity and Venture Capital</span>
+      <span class="org">Universidad de Lima</span><span class="when">mar 2026</span>
+      <span class="role">Obras por Impuestos</span>
+    </div>
+    <div class="item">
+      <span class="org">Universidad de Lima</span><span class="when">dic 2025</span>
+      <span class="role">Análisis Técnico Aplicado al Trading Bursátil</span>
+    </div>
+    <div class="item">
+      <span class="org">Banco Central de Reserva del Perú</span><span class="when">2025</span>
+      <span class="role">Seleccionado para el Curso de Extensión de Finanzas Avanzadas</span>
     </div>
   </section>
 
@@ -195,8 +206,25 @@
   .back { display: inline-block; margin: 40px 0 0; font-size: 15px; text-decoration: none; }
   article { padding: 24px 0 48px; }
   article h1 { font-size: clamp(26px, 5vw, 36px); margin: 8px 0 6px; }
-  article h2 { font-size: 20px; margin: 28px 0 8px; }
-  .meta { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+  article h2 { font-size: 22px; margin: 44px 0 10px; color: var(--accent); }
+  article p { margin: 0 0 16px; }
+  article strong { color: var(--text); font-weight: 600; }
+  .bajada { font-size: 19px; color: var(--muted); margin: 0 0 10px; line-height: 1.45; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 24px; line-height: 1.6; }
+  .cifras + p { font-size: 18px; line-height: 1.6; color: var(--text); margin-bottom: 8px; }
+  details.anexo summary { cursor: pointer; display: inline-block; padding: 8px 16px; border: 1px solid var(--accent);
+                           border-radius: 6px; color: var(--accent); font-weight: 500; font-size: 15px; list-style: none; }
+  details.anexo summary::-webkit-details-marker { display: none; }
+  details.anexo summary::before { content: "▸ "; }
+  details.anexo[open] summary::before { content: "▾ "; }
+  details.anexo[open] summary { margin-bottom: 16px; }
+  .clave { font-weight: 600; font-size: 17px; margin: 28px 0 -8px; padding-left: 12px; border-left: 3px solid var(--accent); }
+  .cifras { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line);
+            border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin: 8px 0 32px; }
+  .cifra { background: var(--bg); padding: 14px 14px 12px; }
+  .cifra strong { display: block; font-size: 26px; line-height: 1.1; white-space: nowrap; color: var(--accent); font-weight: 600; }
+  .cifra span { display: block; font-size: 13px; color: var(--muted); margin-top: 6px; line-height: 1.35; }
+  @media (max-width: 640px) { .cifras { grid-template-columns: repeat(2, 1fr); } }
   .tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .04em;
          text-transform: uppercase; color: var(--accent); background: var(--accent-soft);
          padding: 2px 8px; border-radius: 4px; }
@@ -211,11 +239,12 @@
   figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
   .tabla { overflow-x: auto; margin: 12px 0 8px; }
   table { border-collapse: collapse; width: 100%; font-size: 14px; }
-  th { background: var(--accent); color: var(--bg); font-weight: 600; text-align: left; padding: 6px 8px;
-       vertical-align: bottom; font-size: 13px; }
+  th { background: #1f3864; color: #fff; font-weight: 600; padding: 8px 8px; font-size: 12px;
+       text-transform: uppercase; text-align: center; vertical-align: middle; line-height: 1.3; }
+  th:first-child { text-align: left; }
   td { padding: 5px 8px; border-bottom: 1px solid var(--line); }
   td:first-child { min-width: 170px; }
-  th.n, td.n { text-align: right; }
+  td.n { text-align: right; }
   td.n { white-space: nowrap; }
   p.fuente { color: var(--muted); font-size: 13px; margin-top: 4px; }
   sup a.fn { text-decoration: none; font-size: 12px; padding: 0 1px; }
@@ -223,7 +252,7 @@
   ol.notas li { margin: 0 0 6px; }
   ol.notas a { text-decoration: none; }
 </style>
-    <a class="entry" href="notas/2026-12-04-inflacion-noviembre.html"><span class="tag">Nota</span> <span class="when">viernes 4 dic 2026</span><br><span class="t">Inflación noviembre 2026: 6,27%, la mayor inflación desde mediados de 2023, expectativas ancladas al rango meta en 2027 y 2028</span><p class="r">La inflación de 12 meses en Lima llegó a 6,27%, empujada por alimentos y transporte; las expectativas apuntan a volver al rango meta desde fines de 2027.</p></a>
+    <a class="entry" href="notas/2026-12-04-inflacion-noviembre.html"><span class="tag">Nota</span> <span class="when">viernes 4 dic 2026</span><br><span class="t">Inflación noviembre 2026: 6,27%, la mayor inflación desde mediados de 2023, pero expectativas dentro del rango meta para 2027 y 2028</span><p class="r">La inflación de 12 meses en Lima llegó a 6,27%, empujada por alimentos y transporte; las expectativas apuntan a volver al rango meta desde fines de 2027.</p></a>
   </section>
   <!-- NOTAS:FIN -->
 
