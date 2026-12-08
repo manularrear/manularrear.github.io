@@ -26,95 +26,119 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: #fbfaf7;
-    --surface: #ffffff;
-    --text: #1c2430;
-    --muted: #5d6673;
-    --line: #e4e1da;
-    --accent: #1f4e79;
-    --accent-soft: #e8eef5;
-  }
+  :root { --bg:#fbfaf7; --surface:#fff; --text:#1c2430; --muted:#5d6673; --line:#e4e1da; --accent:#1f4e79; --accent-soft:#e8eef5; }
   @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #12161c;
-      --surface: #1a2029;
-      --text: #e6e9ee;
-      --muted: #9aa3af;
-      --line: #2a313c;
-      --accent: #8fb6dc;
-      --accent-soft: #1f2a37;
-    }
+    :root { --bg:#12161c; --surface:#1a2029; --text:#e6e9ee; --muted:#9aa3af; --line:#2a313c; --accent:#8fb6dc; --accent-soft:#1f2a37; }
   }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font: 16px/1.6 "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
-  a { color: var(--accent); }
-  h1, h2 { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; }
-
-  header { padding: 72px 0 40px; border-bottom: 1px solid var(--line); }
-  h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.15; margin: 0 0 10px; }
-  .tagline { font-size: 19px; color: var(--accent); font-weight: 500; margin: 0 0 6px; }
-  .sub { color: var(--muted); margin: 0 0 24px; }
-  .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
-  .btn {
-    display: inline-block; padding: 9px 18px; border-radius: 6px;
-    text-decoration: none; font-weight: 500; font-size: 15px;
-    border: 1px solid var(--accent);
-  }
-  .btn.primary { background: var(--accent); color: var(--bg); }
-  .btn.ghost { color: var(--accent); }
-
-  .stats {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
-    padding: 28px 0; border-bottom: 1px solid var(--line);
-  }
-  .stat strong { display: block; font-size: 22px; font-weight: 600; }
-  .stat span { font-size: 13px; color: var(--muted); }
-
-  section { padding: 36px 0; border-bottom: 1px solid var(--line); }
-  h2 { font-size: 24px; margin: 0 0 20px; }
-  .item { display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; margin-bottom: 20px; }
-  .item:last-child { margin-bottom: 0; }
-  .org { font-weight: 600; font-size: 17px; }
-  .when { color: var(--muted); font-size: 14px; white-space: nowrap; }
-  .role { color: var(--muted); font-size: 15px; grid-column: 1 / -1; }
-  .line { grid-column: 1 / -1; margin: 2px 0 0; }
-
-  footer { padding: 36px 0 56px; color: var(--muted); font-size: 15px; }
-  footer p { margin: 4px 0; }
-
-  @media (max-width: 560px) {
-    header { padding-top: 48px; }
-    .stats { grid-template-columns: 1fr; }
-    .item { grid-template-columns: 1fr; }
-    .when { white-space: normal; }
-  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 "Inter", system-ui, "Segoe UI", sans-serif; }
+  .wrap { max-width:820px; margin:0 auto; padding:0 16px; }
+  a { color:var(--accent); }
+  h1, h2, h3 { font-family:"Source Serif 4", Georgia, serif; font-weight:600; }
+  nav { border-bottom:1px solid var(--line); background:var(--surface); position:sticky; top:0; z-index:2; }
+  nav .wrap { display:flex; gap:22px; flex-wrap:wrap; padding-top:14px; padding-bottom:14px; font-size:15px; }
+  nav a { text-decoration:none; color:var(--muted); cursor:pointer; }
+  nav a.activo { color:var(--accent); font-weight:600; border-bottom:2px solid var(--accent); padding-bottom:2px; }
+  section.tab { display:none; padding-bottom:56px; }
+  section.tab.activo { display:block; }
+  header { padding:52px 0 28px; border-bottom:1px solid var(--line); }
+  h1 { font-size:clamp(28px,5vw,42px); line-height:1.15; margin:0 0 10px; }
+  h2 { font-size:24px; margin:36px 0 12px; }
+  .tagline { font-size:20px; font-weight:600; color:var(--accent); margin:0 0 6px; letter-spacing:.02em; }
+  .sub { color:var(--muted); margin:0 0 20px; font-size:17px; }
+  .btn { display:inline-block; padding:9px 18px; border-radius:6px; text-decoration:none; font-weight:500; font-size:15px; border:1px solid var(--accent); margin-right:8px; }
+  .btn.primary { background:var(--accent); color:var(--bg); }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+  .grid.dos { grid-template-columns:1fr 1fr; }
+  @media (max-width:680px) { .grid, .grid.dos { grid-template-columns:1fr; } }
+  .card { background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:20px; display:flex; flex-direction:column; }
+  .card h3 { font-size:20px; margin:0 0 6px; }
+  .card p { margin:0 0 10px; font-size:15px; }
+  .card .ir { margin-top:auto; font-weight:500; font-size:14px; text-decoration:none; cursor:pointer; }
+  .destacado { display:grid; grid-template-columns:170px 1fr; gap:20px; align-items:center; background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:20px; text-decoration:none; color:inherit; }
+  @media (max-width:680px) { .destacado { grid-template-columns:1fr; } }
+  .cifra { font-size:46px; font-weight:600; color:var(--accent); line-height:1; }
+  .cifra small { display:block; font-size:13px; color:var(--muted); font-weight:400; margin-top:6px; }
+  .tag { display:inline-block; font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.04em; color:var(--accent); background:var(--accent-soft); padding:2px 8px; border-radius:4px; margin-right:6px; }
+  .fecha { font-size:13px; color:var(--muted); }
+  .entry { display:block; padding:16px 0; border-bottom:1px solid var(--line); text-decoration:none; color:inherit; }
+  .entry .t { font-weight:600; font-size:17px; }
+  .entry p { margin:4px 0 0; color:var(--muted); font-size:15px; }
+  .pend { color:var(--muted); font-style:italic; }
+  .item { padding:12px 0; border-bottom:1px solid var(--line); }
+  .org { font-weight:600; } .when { float:right; color:var(--muted); font-size:14px; }
+  .role { display:block; color:var(--muted); font-size:15px; }
+  table { border-collapse:collapse; width:100%; font-size:14px; }
+  th { background:var(--accent); color:var(--bg); font-size:12px; text-transform:uppercase; padding:7px 8px; text-align:left; }
+  td { border-bottom:1px solid var(--line); padding:7px 8px; vertical-align:top; }
+  .logo { width:48px; height:48px; border-radius:10px; background:var(--accent-soft); color:var(--accent); display:flex; align-items:center; justify-content:center; font-weight:600; font-size:20px; margin-bottom:12px; }
+  .rubro { font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); margin:0 0 10px !important; }
+  .ph { background:#fff3c4; color:#1c2430; padding:0 4px; border-radius:3px; }
+  footer { border-top:1px solid var(--line); padding:24px 0 40px; color:var(--muted); font-size:14px; }
+  .item { display:grid; grid-template-columns:1fr auto; gap:2px 16px; margin-bottom:20px; padding:0; border:0; }
+  .org { font-weight:600; font-size:17px; } .when { float:none; color:var(--muted); font-size:14px; white-space:nowrap; }
+  .role { color:var(--muted); font-size:15px; grid-column:1 / -1; } .line { grid-column:1 / -1; margin:2px 0 0; }
+  @media (max-width:680px) { .item { grid-template-columns:1fr; } .when { white-space:normal; } }
+  #sobremi section { padding:8px 0 8px; border-bottom:1px solid var(--line); }
+  #sobremi header .buttons { display:flex; flex-wrap:wrap; gap:10px; }
+  #sobremi header .btn { margin-right:0; }
+  .org a, .role a { color:inherit; }
+  details.bloque { border:1px solid var(--line); border-radius:8px; margin-bottom:10px; background:var(--surface); }
+  details.bloque summary { cursor:pointer; padding:12px 16px; font-weight:600; font-size:16px; }
+  details.bloque > table, details.bloque > p { margin:0 16px 14px; width:calc(100% - 32px); }
+  .card.emp { flex-direction:row; gap:20px; align-items:flex-start; }
+  .card.emp .logo { flex:0 0 48px; margin:4px 0 0; }
+  @media (max-width:680px) { .card.emp { flex-direction:column; } }
+  footer { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  footer a { color:inherit; }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <!-- MENU:INICIO -->
-  <style>
-  .menu { display: flex; gap: 22px; padding: 18px 0 12px; border-bottom: 1px solid var(--line); font-size: 15px; }
-  .menu a { text-decoration: none; color: var(--muted); font-weight: 500; padding-bottom: 4px; }
-  .menu a:hover { color: var(--accent); }
-  .menu a.activo { color: var(--accent); border-bottom: 2px solid var(--accent); }
-</style>
-  <nav class="menu"><a href="index.html" class="activo">Sobre mí</a><a href="notas/index.html">Publicaciones</a></nav>
-  <!-- MENU:FIN -->
+<!-- SITIO:PESTANAS -->
+<nav><div class="wrap">
+  <a href="#inicio" data-tab="inicio" class="activo">Inicio</a>
+  <a href="#sobremi" data-tab="sobremi">Sobre mí</a>
+  <a href="#publicaciones" data-tab="publicaciones">Publicaciones</a>
+  <a href="#educacion" data-tab="educacion">Educación</a>
+  <a href="#proyectos" data-tab="proyectos">Proyectos</a>
+</div></nav>
 
+<div class="wrap">
+
+<!-- INICIO -->
+<section class="tab activo" id="inicio">
   <header>
+    <p class="tagline">INFRAESTRUCTURA · PRIVATE EQUITY · REAL ESTATE</p>
     <h1>Manuel Fernando Larrea Roller</h1>
+    <p class="sub" style="margin:0 0 10px">Inversiones · Financiamiento · Finanzas Corporativas</p>
+    <p class="sub" style="font-size:15px;margin:0">Economista especializado en Finanzas</p>
+    <p class="sub" style="font-size:15px;margin:0">Redacción sobre economía y finanzas</p>
+    <p class="sub" style="font-size:15px">Lima, Perú</p>
+    <a class="btn primary" href="cv.pdf" download="CV_Manuel Fernando Larrea.pdf">Descargar CV</a><a class="btn" href="https://www.linkedin.com/in/maferlarrear">LinkedIn</a>
+  </header>
+
+  <h2>Lo último</h2>
+  <a class="destacado" href="notas/2026-12-04-inflacion-noviembre.html">
+    <div class="cifra">6,27%<small>Inflación a 12 meses, Lima</small></div>
+    <div><span class="tag">Inflación</span><span class="fecha">Viernes 4 de diciembre de 2026</span>
+      <div style="font-weight:600;font-size:18px;margin-top:6px">La mayor inflación desde mediados de 2023, pero expectativas dentro del rango meta para 2027 y 2028</div></div>
+  </a>
+
+  <h2>Qué encontrarás aquí</h2>
+  <div class="grid">
+    <div class="card"><h3>Sobre mí</h3><p>Experiencia profesional en infraestructura y finanzas.<br>Formación académica.</p><a class="ir" href="#sobremi">Ver perfil →</a></div>
+    <div class="card"><h3>Publicaciones</h3><p>Análisis recurrente en finanzas y economía.<br>Notas de coyuntura y análisis especiales.</p><a class="ir" href="#publicaciones">Ver publicaciones →</a></div>
+    <div class="card"><h3>Educación</h3><p>Videos enfocados en economía y finanzas.<br>Biblioteca de reportes peruanos.</p><a class="ir" href="#educacion">Ir a Educación →</a></div>
+  </div>
+</section>
+
+<!-- SOBRE MI -->
+<section class="tab" id="sobremi">
+  <header>
     <p class="tagline" style="font-size:22px;font-weight:600;margin-bottom:8px">INFRAESTRUCTURA · PRIVATE EQUITY · REAL ESTATE</p>
+    <h1>Manuel Fernando Larrea Roller</h1>
     <p style="font-size:18px;margin:0 0 10px">Inversiones · Financiamiento · Finanzas Corporativas</p>
-    <p class="sub" style="font-size:14px;margin:0">Bachiller en Economía · Agregación en Finanzas (en curso) · Universidad del Pacífico</p>
+    <p class="sub" style="font-size:14px;margin:0">Bachiller en Economía · Bachiller en Finanzas (en curso) · Universidad del Pacífico</p>
     <p class="sub" style="font-size:14px;margin:0">BSc Economics and Finance (en curso) · University of London (LSE)</p>
     <p class="sub" style="font-size:14px">Lima, Perú</p>
     <div class="buttons">
@@ -158,6 +182,7 @@
     </div>
   </section>
 
+
   <section>
     <h2>Formación</h2>
     <div class="item">
@@ -173,8 +198,8 @@
   <section>
     <h2>Reconocimientos y cursos</h2>
     <div class="item">
-      <span class="org">Universidad de Lima</span><span class="when">mar – may 2026</span>
-      <span class="role">Curso especializado en Estrategias de Negociación y Resolución de Conflictos</span>
+      <span class="org">Universidad de Lima</span><span class="when">may 2026</span>
+      <span class="role">Estrategias de Negociación y Resolución de Conflictos</span>
     </div>
     <div class="item">
       <span class="org">Universidad de Lima</span><span class="when">mar 2026</span>
@@ -203,69 +228,115 @@
     </div>
   </section>
 
-  <!-- NOTAS:INICIO -->
-  <section id="notas">
-    <h2>Notas y videos</h2>
-<style>
-  .back { display: inline-block; margin: 40px 0 0; font-size: 15px; text-decoration: none; }
-  article { padding: 24px 0 48px; }
-  article h1 { font-size: clamp(26px, 5vw, 36px); margin: 8px 0 6px; }
-  article h2 { font-size: 22px; margin: 44px 0 10px; color: var(--accent); }
-  article p { margin: 0 0 16px; }
-  article strong { color: var(--text); font-weight: 600; }
-  .bajada { font-size: 19px; color: var(--muted); margin: 0 0 10px; line-height: 1.45; }
-  .meta { color: var(--muted); font-size: 14px; margin: 0 0 24px; line-height: 1.6; }
-  .cifras + p { font-size: 18px; line-height: 1.6; color: var(--text); margin-bottom: 8px; }
-  details.anexo summary { cursor: pointer; display: inline-block; padding: 8px 16px; border: 1px solid var(--accent);
-                           border-radius: 6px; color: var(--accent); font-weight: 500; font-size: 15px; list-style: none; }
-  details.anexo summary::-webkit-details-marker { display: none; }
-  details.anexo summary::before { content: "▸ "; }
-  details.anexo[open] summary::before { content: "▾ "; }
-  details.anexo[open] summary { margin-bottom: 16px; }
-  .clave { font-weight: 600; font-size: 17px; margin: 28px 0 -8px; padding-left: 12px; border-left: 3px solid var(--accent); }
-  .cifras { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line);
-            border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin: 8px 0 32px; }
-  .cifra { background: var(--bg); padding: 14px 14px 12px; }
-  .cifra strong { display: block; font-size: 26px; line-height: 1.1; white-space: nowrap; color: var(--accent); font-weight: 600; }
-  .cifra span { display: block; font-size: 13px; color: var(--muted); margin-top: 6px; line-height: 1.35; }
-  @media (max-width: 640px) { .cifras { grid-template-columns: repeat(2, 1fr); } }
-  .tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .04em;
-         text-transform: uppercase; color: var(--accent); background: var(--accent-soft);
-         padding: 2px 8px; border-radius: 4px; }
-  .video { position: relative; padding-top: 56.25%; margin: 0 0 24px; border-radius: 8px; overflow: hidden; }
-  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-  .entry { display: block; text-decoration: none; color: inherit; padding: 14px 0;
-           border-top: 1px solid var(--line); }
-  .entry:first-of-type { border-top: 0; padding-top: 0; }
-  .entry .t { font-weight: 600; color: var(--accent); }
-  .entry .r { color: var(--muted); font-size: 15px; margin: 2px 0 0; }
-  figure { margin: 20px 0 24px; }
-  figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
-  .tabla { overflow-x: auto; margin: 12px 0 8px; }
-  table { border-collapse: collapse; width: 100%; font-size: 14px; }
-  th { background: #1f3864; color: #fff; font-weight: 600; padding: 8px 8px; font-size: 12px;
-       text-transform: uppercase; text-align: center; vertical-align: middle; line-height: 1.3; }
-  th:first-child { text-align: left; }
-  td { padding: 5px 8px; border-bottom: 1px solid var(--line); }
-  td:first-child { min-width: 170px; }
-  td.n { text-align: right; }
-  td.n { white-space: nowrap; }
-  p.fuente { color: var(--muted); font-size: 13px; margin-top: 4px; }
-  sup a.fn { text-decoration: none; font-size: 12px; padding: 0 1px; }
-  ol.notas { font-size: 14px; color: var(--muted); padding-left: 22px; }
-  ol.notas li { margin: 0 0 6px; }
-  ol.notas a { text-decoration: none; }
-</style>
-    <a class="entry" href="notas/2026-12-04-inflacion-noviembre.html"><span class="tag">Nota</span> <span class="when">viernes 4 dic 2026</span><br><span class="t">Inflación noviembre 2026: 6,27%, la mayor inflación desde mediados de 2023, pero expectativas dentro del rango meta para 2027 y 2028</span><p class="r">La inflación de 12 meses en Lima llegó a 6,27%, empujada por alimentos y transporte; las expectativas apuntan a volver al rango meta desde fines de 2027.</p></a>
+  <section>
+    <h2>Actividades extracurriculares</h2>
+    <div class="item">
+      <span class="org">Lideratum</span><span class="when">abr 2025 – jul 2026</span>
+      <span class="role">Programa de Liderazgo y Desarrollo: Participante (L95), Senior (L98) y Staff (L105)</span>
+    </div>
+    <div class="item">
+      <span class="org">Centro de Estudiantes de la Universidad del Pacífico (CEUP)</span><span class="when">ene – dic 2024</span>
+      <span class="role">Director de Finanzas</span>
+    </div>
+    <div class="item">
+      <span class="org">Sin Parámetros UP</span><span class="when">2019 · 2022 – 2023</span>
+      <span class="role">Miembro de Redacción y Eventos</span>
+    </div>
   </section>
-  <!-- NOTAS:FIN -->
 
-  <footer>
-    <p><strong>Contacto</strong></p>
-    <p><a href="mailto:manularrear@gmail.com">manularrear@gmail.com</a> · <a href="https://www.linkedin.com/in/maferlarrear" rel="noopener">linkedin.com/in/maferlarrear</a></p>
-    <p>Lima, Perú</p>
-  </footer>
+</section>
 
+
+<!-- PUBLICACIONES -->
+<section class="tab" id="publicaciones">
+  <header><h1>Publicaciones</h1><p class="sub">Notas de coyuntura, análisis especiales y series recurrentes sobre economía y finanzas.</p></header>
+  <h2>Notas de coyuntura</h2>
+  <div class="entry pend">Próximamente</div>
+  <h2>Análisis especiales</h2>
+  <div class="entry pend">Próximamente</div>
+  <h2>Series recurrentes</h2>
+  <a class="entry" href="notas/2026-12-04-inflacion-noviembre.html"><span class="tag">Inflación</span><span class="fecha">viernes 4 dic 2026</span><br><span class="t">Inflación noviembre 2026: 6,27%, la mayor inflación desde mediados de 2023, pero expectativas dentro del rango meta para 2027 y 2028</span><p>Alimentos y transporte explican el 70% de la inflación.</p></a>
+  <div class="entry pend"><span class="tag">Expectativas</span> Próximamente</div>
+  <div class="entry pend"><span class="tag">Actividad</span> Próximamente</div>
+  <div class="entry pend"><span class="tag">Obras por Impuestos</span> Próximamente</div>
+</section>
+
+<!-- EDUCACION -->
+<section class="tab" id="educacion">
+  <header><h1>Educación</h1><p class="sub">Material educativo de economía y publicaciones peruanas.</p></header>
+  <h2>Videos</h2>
+  <div class="grid">
+    <div class="card"><h3>Economía</h3><p class="pend">Próximamente</p></div>
+    <div class="card"><h3>Macroeconomía</h3><p class="pend">Próximamente</p></div>
+    <div class="card"><h3>Finanzas</h3><p class="pend">Próximamente</p></div>
+  </div>
+  <h2>Biblioteca</h2>
+  <input id="buscar" type="search" placeholder="Busca un tema: inflación, fiscal, empresas…" style="width:100%;padding:10px 12px;font-size:15px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text);margin-bottom:12px">
+  <details class="bloque"><summary>Reportes</summary>
+    <table class="bib">
+      <tr><th>Tema</th><th>Entidad · publicación</th><th>Frecuencia</th></tr>
+      <tr><td>Inflación</td><td><a href="https://www.inei.gob.pe/biblioteca-virtual/boletines/informe-de-precios/1/">INEI · Informe Técnico de Variación de Precios</a></td><td>Mensual</td></tr>
+      <tr><td>Política monetaria</td><td><a href="https://www.bcrp.gob.pe/">BCRP · Programa Monetario</a></td><td>Mensual</td></tr>
+      <tr><td>Coyuntura</td><td><a href="https://www.bcrp.gob.pe/publicaciones/nota-semanal.html">BCRP · Nota Semanal</a></td><td>Semanal</td></tr>
+      <tr><td>Proyecciones</td><td><a href="https://www.bcrp.gob.pe/docs/Publicaciones/Reporte-Inflacion/2025/diciembre/reporte-de-inflacion-diciembre-2025.pdf">BCRP · Reporte de Inflación</a></td><td>Trimestral</td></tr>
+      <tr><td>Actividad</td><td><a href="https://www.gob.pe/institucion/inei/colecciones/6050-producci-n-nacional">INEI · Producción Nacional</a></td><td>Mensual</td></tr>
+      <tr><td>Sistema financiero</td><td><a href="https://www.bcrp.gob.pe/">BCRP · Reporte de Estabilidad Financiera</a></td><td>Semestral</td></tr>
+      <tr><td>Fiscal</td><td><a href="https://www.mef.gob.pe/">MEF · Marco Macroeconómico Multianual</a></td><td>Anual</td></tr>
+      <tr><td>Fiscal</td><td><a href="https://cf.gob.pe/">Consejo Fiscal · Informes y pronunciamientos</a></td><td>Eventual</td></tr>
+    </table>
+  </details>
+  <details class="bloque"><summary>Bases de datos</summary>
+    <table class="bib">
+      <tr><th>Tema</th><th>Entidad · publicación</th><th>Frecuencia</th></tr>
+      <tr><td>Inflación</td><td><a href="https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PN01273PM/html">BCRPData · IPC Lima Metropolitana, var. % 12 meses (PN01273PM)</a></td><td>Mensual</td></tr>
+      <tr><td>Expectativas</td><td><a href="https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PD12912AM/html">BCRPData · Expectativa de inflación a 12 meses (PD12912AM)</a></td><td>Mensual</td></tr>
+      <tr><td>Empresas</td><td><a href="https://www.smv.gob.pe/SIMV/Bp_InformacionFinanciera?op=bq11">SMV · Información financiera de empresas listadas</a></td><td>Trimestral</td></tr>
+    </table>
+  </details>
+  <details class="bloque"><summary>Literatura</summary>
+    <p class="pend" style="padding:8px 0">Próximamente: estudios e investigaciones peruanos.</p>
+  </details>
+  <p id="vacio" class="pend" style="display:none">No hay resultados para esa búsqueda.</p>
+</section>
+
+<!-- PROYECTOS -->
+<section class="tab" id="proyectos">
+  <header><h1>Proyectos</h1><p class="sub">Legado personal.</p></header>
+  <div style="margin-top:28px">
+    <div class="card emp" style="align-items:center"><div class="logo">C</div><div><h3 style="margin:0">Convoca Consultores <span class="tag" style="vertical-align:middle;margin-left:6px">Próximamente</span></h3></div></div>
+  </div>
+</section>
+
+<footer><span><a href="mailto:manularrear@gmail.com">manularrear@gmail.com</a> · <a href="https://www.linkedin.com/in/maferlarrear" rel="noopener">linkedin.com/in/maferlarrear</a></span><span>Lima, Perú</span></footer>
 </div>
+
+<script>
+  function ir(id) {
+    document.querySelectorAll('section.tab').forEach(s => s.classList.toggle('activo', s.id === id));
+    document.querySelectorAll('nav a').forEach(a => a.classList.toggle('activo', a.dataset.tab === id));
+    window.scrollTo(0, 0);
+  }
+  document.querySelectorAll('[data-tab]').forEach(a => a.addEventListener('click', () => ir(a.dataset.tab)));
+  document.querySelectorAll('[data-ir]').forEach(a => a.addEventListener('click', () => ir(a.dataset.ir)));
+  if (location.hash) ir(location.hash.slice(1));
+  window.addEventListener('hashchange', () => ir(location.hash.slice(1) || 'inicio'));
+  function filtrar() {
+    const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+    const q = norm(document.getElementById("buscar").value);
+    let total = 0;
+    document.querySelectorAll("details.bloque").forEach(d => {
+      let n = 0;
+      d.querySelectorAll("table.bib tr").forEach((tr, i) => {
+        if (i === 0) return;
+        const ok = norm(tr.textContent).includes(q);
+        tr.style.display = ok ? "" : "none"; if (ok) n++;
+      });
+      if (q) d.open = n > 0;
+      total += n;
+    });
+    document.getElementById("vacio").style.display = (q && !total) ? "block" : "none";
+  }
+  document.getElementById("buscar").addEventListener("input", filtrar);
+</script>
 </body>
 </html>
